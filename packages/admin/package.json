@@ -149,7 +149,7 @@
     "@tiptap/y-tiptap": "catalog:",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.3.2",
+    "dompurify": "^3.5.0",
     "highlight.js": "catalog:",
     "lib0": "catalog:",
     "lowlight": "catalog:",
@@ -182,7 +182,7 @@
     "tailwindcss": "^4.1.10",
     "tsdown": "catalog:",
     "typescript": "catalog:",
-    "vite": "^7.0.0",
+    "vite": "^6.4.5",
     "vitest": "catalog:",
     "vitest-browser-react": "^2.2.0"
   },
